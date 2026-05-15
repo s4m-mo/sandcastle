@@ -1,0 +1,8 @@
+config:
+  name: test
+  version: 1.0.0
+
+tasks:
+  run:
+    - Hello, World!
+    - Hello, World Again!
